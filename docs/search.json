@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum vitae",
+    "section": "",
+    "text": "Download CV"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Isabela Drumond Fonseca",
+    "section": "",
+    "text": "LinkedIn\n  \n  \n    \n     Email\n  \n\n\n\n\nWelcome!\nI’m a PhD student in Biomedical & Health Informatics at CWRU, and I’m passionate about exploring the genetic architecture underlying phenotypes. Whether I’m diving into data on my computer or working at the lab bench, I’m endlessly fascinated by the science.\nWhen I’m not in “scientist mode,” you’ll probably find me doing one of my other hobbies: reading romance books, watching spooky horror movies, baking cakes (because it makes the house smell good), or enjoying slow moments with friends and family. Also, I love cats! I’m always happy to talk about them :)"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Identification of novel molecular markers as promising targets for early diagnosis and therapeutic intervention in sarcopenia."
+  },
+  {
+    "objectID": "projects.html#development-of-bioinformatics-strategies-for-identifying-molecular-markers-of-sarcopenia",
+    "href": "projects.html#development-of-bioinformatics-strategies-for-identifying-molecular-markers-of-sarcopenia",
+    "title": "Projects",
+    "section": "",
+    "text": "Identification of novel molecular markers as promising targets for early diagnosis and therapeutic intervention in sarcopenia."
+  },
+  {
+    "objectID": "projects.html#the-genetics-of-muscle-health",
+    "href": "projects.html#the-genetics-of-muscle-health",
+    "title": "Projects",
+    "section": "The Genetics of Muscle Health",
+    "text": "The Genetics of Muscle Health\nGenetic contributions to muscle health and sport performance in a Brazilian professional athletes sample."
+  },
+  {
+    "objectID": "projects.html#evaluation-of-ace-id-polymorphism-as-a-molecular-marker-for-sarcopenia",
+    "href": "projects.html#evaluation-of-ace-id-polymorphism-as-a-molecular-marker-for-sarcopenia",
+    "title": "Projects",
+    "section": "Evaluation of ACE-I/D Polymorphism as a Molecular Marker for Sarcopenia",
+    "text": "Evaluation of ACE-I/D Polymorphism as a Molecular Marker for Sarcopenia\nCollaborated Investigated the relationship between ACE I/D polymorphism and sarcopenia risk in older adults."
+  },
+  {
+    "objectID": "projects.html#development-of-teaching-materials-for-instruction-on-pleiotropy-in-higher-education",
+    "href": "projects.html#development-of-teaching-materials-for-instruction-on-pleiotropy-in-higher-education",
+    "title": "Projects",
+    "section": "Development of Teaching Materials for Instruction on Pleiotropy in Higher Education",
+    "text": "Development of Teaching Materials for Instruction on Pleiotropy in Higher Education\nDevelopment of an innovative teaching material for higher education on pleiotropy, integrating bioinformatics and an inquiry-based approach to enhance student understanding and autonomy."
+  },
+  {
+    "objectID": "projects.html#association-of-actn3---r577x-polymorphism-with-sarcopenia-status-and-performance",
+    "href": "projects.html#association-of-actn3---r577x-polymorphism-with-sarcopenia-status-and-performance",
+    "title": "Projects",
+    "section": "Association of ACTN3 - R577X Polymorphism with Sarcopenia Status and Performance",
+    "text": "Association of ACTN3 - R577X Polymorphism with Sarcopenia Status and Performance\nCollaborated Explored ACTN3 variant’s impact on muscle performance and sarcopenia."
+  },
+  {
+    "objectID": "Publications.html",
+    "href": "Publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Title: Pleiotropic Effects on Sarcopenia Subphenotypes Point to Potential Molecular Markers for the Disease\nAuthors: Fonseca ID., Fabbri LE., Moraes L., Coelho DB., Dos Santos FC., Rosse I.\nJournal: Archives of Gerontology and Geriatrics\nDate: June 28, 2024\nDOI: 10.1016/j.archger.2024.105553\nStatus: Published"
+  },
+  {
+    "objectID": "Publications.html#refereed-journal-articles",
+    "href": "Publications.html#refereed-journal-articles",
+    "title": "Publications",
+    "section": "",
+    "text": "Title: Pleiotropic Effects on Sarcopenia Subphenotypes Point to Potential Molecular Markers for the Disease\nAuthors: Fonseca ID., Fabbri LE., Moraes L., Coelho DB., Dos Santos FC., Rosse I.\nJournal: Archives of Gerontology and Geriatrics\nDate: June 28, 2024\nDOI: 10.1016/j.archger.2024.105553\nStatus: Published"
+  },
+  {
+    "objectID": "Publications.html#manuscripts-in-preparation",
+    "href": "Publications.html#manuscripts-in-preparation",
+    "title": "Publications",
+    "section": "Manuscripts in Preparation",
+    "text": "Manuscripts in Preparation\nTitle: A Gene with Multiple Effects – Educational Material for Teaching Pleiotropy in Higher Education (In Portuguese)\nAuthors: Fonseca ID., Rosse I., Silva F., Quaresma S., Penido, R.\nStatus: In Preparation\nTitle: Association Study of FTO rs9939609 Variant With Sarcopenia in Older Adults From Brazil\nAuthors: Fonseca ID., Rosse I., Dos Santos FC\nStatus: In Preparation\nTitle: Association Analysis of variants in the FTO and RPS10 Genes with Sports Performance\nAuthors: Fonseca ID., Rosse I.\nStatus: In Preparation"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Embracing Statistical Thoughtfulness in 2026",
+    "section": "",
+    "text": "The era of treating p&lt;0.05 as a “magic number” has finished. We have transitioned away from the “alchemy of uncertainty laundering” as Andrew Gelman so aptly described the attempt to transmute the messy randomness of data into the false gold of certainty. Today, the field prioritizes an honest appraisal of variation and evidence, recognizing that scientific truth cannot be reduced to a binary threshold."
+  },
+  {
+    "objectID": "blog.html#the-problem-with-the-bright-line-rule",
+    "href": "blog.html#the-problem-with-the-bright-line-rule",
+    "title": "Embracing Statistical Thoughtfulness in 2026",
+    "section": "The Problem with the “Bright-Line” Rule",
+    "text": "The Problem with the “Bright-Line” Rule\nThe traditional obsession with “statistical significance” was never a rule for science. Cobb delineated four distinct stages in the evolution of this damage: it began as a summary of evidence, morphed into a rule for authors to reject the null if p&lt;0.05, then a rule for editors to reject articles if p&gt;0.05, and eventually a rule for journals to reject p-values entirely. This mechanical approach to inference creates a “bright-line” rule that ignores the nuance of the real world.\n\n“This is a world where researchers are free to treat p=0.051 and p=0.049 as not being categorically different, where authors no longer find themselves constrained to selectively publish their results based on a single magic number.”\n— ASA 2019 Statement\n\nBecause of “Researcher Degrees of Freedom”, it is unacceptably easy to find significance in almost any dataset. When analysis paths are contingent on the data itself, we face a hidden multiple comparisons problem that makes a single p-value an unreliable arbiter of truth."
+  },
+  {
+    "objectID": "blog.html#the-atom-framework",
+    "href": "blog.html#the-atom-framework",
+    "title": "Embracing Statistical Thoughtfulness in 2026",
+    "section": "The ATOM Framework",
+    "text": "The ATOM Framework\nWhile the 2016 ASA Statement focused primarily on “what not to do,” the 2019 pivot provided the roadmap for modern practice.\nThe ATOM framework\n\nAccept Uncertainty: We must acknowledge that statistical methods do not rid data of randomness. We are now tasked to quantify and visualize the potential for error in every conclusion.\nThoughtful: Statistical thoughtfulness starts with clearly expressed objectives. It requires us to consider a multitude of analysis techniques, rather than hunting for a single significant result.\nOpen: Proper inference requires reporting all analytic paths explored, regardless of the outcome.\nModest: No individual study provides the final word, and the difference between “significant” and “not significant” is not, itself, necessarily significant.\n\n\nOld Habits vs. Modern Inference\n\n\n\n\n\n\n\nOld Habits\nModern Inference\n\n\n\n\nDichotomize p-values into “significant” vs. “non-significant” based on α=0.05\nInterpret effect size magnitude and the width of uncertainty intervals\n\n\nUse “uncertainty laundering” to reach a binary “yes/no” conclusion\nAccept uncertainty as an inherent and quantifiable part of the data\n\n\nSelective reporting of “significant” findings to satisfy editors\nFull transparency regarding “Researcher Degrees of Freedom” and analytic paths\n\n\nTreating p&lt;0.05 as a mechanical “rule for editors”\nUsing statistical thoughtfulness and ATOM to evaluate evidence"
+  },
+  {
+    "objectID": "blog.html#practical-application",
+    "href": "blog.html#practical-application",
+    "title": "Embracing Statistical Thoughtfulness in 2026",
+    "section": "Practical Application",
+    "text": "Practical Application\nThe failure of “old habits” is best seen in the Space Shuttle O-Ring data. When engineers used a linear probability model to predict failures, the model (fit1) suggested a burst probability of 1.75 at 31 degrees F. This is a physical impossibility that perfectly illustrates the danger of applying mechanical linear rules to binary outcomes without “Thoughtful” consideration.\nAlso, in a notable study on testosterone replacement therapy (TRT), a Hazard Ratio (HR) of 0.90 (p=0.0255) comparing “Normalized TRT” to “Non-normalized TRT” was hailed as an effect. Meanwhile, an HR of 0.89 (p=0.0675) comparing “Non-normalized TRT” to “No TRT” was dismissed as having “no statistical difference.” To categorize these nearly identical effect sizes differently based on a 0.05 threshold is a failure of scientific logic.\n\n“If a p-value of 0.06 trends toward statistical significance, then doesn’t a p-value of 0.04 trend toward non-significance?”\n-Randy Sweis."
+  },
+  {
+    "objectID": "blog.html#the-responsibility-of-the-analyst",
+    "href": "blog.html#the-responsibility-of-the-analyst",
+    "title": "Embracing Statistical Thoughtfulness in 2026",
+    "section": "The Responsibility of the Analyst",
+    "text": "The Responsibility of the Analyst\nAs the “Grumpy Old Health Stats Dude” reminds us, a mistake in the operating room threatens a single life, but a mistake in statistical analysis can lead to hundreds of early deaths due to the sheer scale of the resulting policy or clinical errors. We have a professional responsibility to move beyond mechanical “bright-line” rules. By remaining Thoughtful, Open, and Modest, we foster a science that is not just “significant,” but truly replicable and honest."
+  }
+]
